@@ -17,19 +17,19 @@ This is a **beta test version (1.0)**, not the finished app.
 
 Get the files from the newest entry on the **Releases** page (right-hand side of this repo):
 
-- `Cerberus_BETA_1.0.apk`
+- the zip file containing `Cerberus_BETA_1.0.apk` (unzip it to get the APK)
 - `SHA256SUMS.txt`
 
 ## Verify before you install
 
-1. Compute the SHA-256 of the APK you downloaded.
+1. Unzip the download, then compute the SHA-256 of the APK inside it (not of the zip).
    - Linux or Termux: `sha256sum Cerberus_BETA_1.0.apk`
    - Windows: `certutil -hashfile Cerberus_BETA_1.0.apk SHA256`
 2. It must match the value in `SHA256SUMS.txt` and on the website Downloads page exactly. If it does not, delete the file and do not install it.
 
-SHA-256 of Cerberus_BETA_1.0.apk: `PASTE HASH HERE`
+SHA-256 of Cerberus_BETA_1.0.apk: `6520a967b6779c9f64d72935277aab4598a3dbc52b7457fa884db2ee97935892  Cerberus_BETA_1.0.apk`
 
-Signing certificate SHA-256: `PASTE FINGERPRINT HERE`
+Signing certificate SHA-256: `35:AA:A9:DA:A8:26:19:ED:A7:41:1A:3A:FF:68:85:94:86:7D:20:D4:17:BA:81:F2:3F:DA:71:00:6B:D9:1A:CB`
 
 ## Install
 
