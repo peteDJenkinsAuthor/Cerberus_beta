@@ -1,6 +1,6 @@
 # Cerberus BETA
 
-Beta test version of **Cerberus Password Manager** for Android. A local-only password manager and secrets vault: no account, no cloud, no ads, no internet permission.
+Beta test versions of **Cerberus Password Manager** for Android and Windows. A local-only password manager and secrets vault: no account, no cloud, no ads, no internet permission.
 
 Website: https://petedjenkinsauthor.github.io/cerberus/
 
@@ -49,6 +49,21 @@ Updates are new releases on the Releases page. Check the hash of each one before
 ## Feedback
 
 Bugs and reports: ghosted.technologies@proton.me. Please include the version number (Settings, About) and what you did.
+
+## Windows beta (0.4.0)
+
+The Windows app is a separate release on the Releases page: **Cerberus for Windows BETA 0.4.0**. It is free, sync with the phone included (syncing on the phone needs Pro). Windows 10 or 11, 64-bit.
+
+Files: `Cerberus_0.4.0_x64-setup.exe` (installer), `Cerberus_0.4.0_x64_en-US.msi` (the same app as an MSI), `SHA256SUMS.txt`, and `Cerberus_Windows_Guide_0.4.pdf` (the desktop guide).
+
+```
+29fdb71790d92f815dab2ea219db8011a74bd8a09b0420861125c544f1224047  Cerberus_0.4.0_x64-setup.exe
+9184d2f4167f9a27076a07c635abe053144dfc4632eebff492496264eef309cd  Cerberus_0.4.0_x64_en-US.msi
+```
+
+1. Check the hash before running it: `certutil -hashfile Cerberus_0.4.0_x64-setup.exe SHA256` (PowerShell, in your Downloads folder). It must match exactly.
+2. The beta is not code-signed yet, so Windows SmartScreen will warn. Click **More info**, then **Run anyway**, only if the hash matched.
+3. Same warnings as the Android beta: it can have bugs and you could lose data, so keep a backup. A PC is less protected than a phone: programs running under your Windows account can read the clipboard and screen, and keyloggers can see what you type. This version makes no network connections.
 
 ## Notice
 
